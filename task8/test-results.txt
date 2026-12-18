@@ -1,0 +1,58 @@
+HAL Extensions: No extensions found
+NT: Listening on NT3 port 1735, NT4 port 5810
+HAL Extensions: No extensions found
+NT: Listening on NT3 port 1735, NT4 port 5810
+HAL Extensions: No extensions found
+
+> Task :test
+
+AutoTest > autoRunsAndEndsStopped() STANDARD_OUT
+    t = 0.0s   drive = 0.49   motor = 0.50   position = 0.00   auto running = true
+    t = 0.5s   drive = 0.49   motor = 0.50   position = 2.40   auto running = true
+    t = 1.0s   drive = 0.49   motor = 0.21   position = 4.44   auto running = true
+    t = 1.5s   drive = 0.49   motor = 0.03   position = 4.91   auto running = true
+    t = 2.0s   drive = 0.00   motor = 0.50   position = 6.39   auto running = true
+    t = 2.5s   drive = 0.00   motor = 0.50   position = 8.79   auto running = true
+    t = 3.0s   drive = 0.00   motor = -0.50   position = 8.43   auto running = true
+    t = 3.5s   drive = 0.00   motor = -0.50   position = 6.02   auto running = true
+    t = 4.0s   drive = 0.00   motor = -0.50   position = 3.62   auto running = true
+    t = 4.5s   drive = 0.00   motor = -0.44   position = 1.22   auto running = true
+    t = 5.0s   drive = 0.00   motor = -0.07   position = 0.20   auto running = true
+    t = 5.5s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 6.0s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 6.5s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 7.0s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 7.5s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 8.0s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 8.5s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 9.0s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 9.5s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+    t = 10.0s   drive = 0.00   motor = 0.00   position = 0.05   auto running = false
+
+AutoTest > autoRunsAndEndsStopped() PASSED
+
+MotorButtonTest > motorRunsWhileAHeldAndStopsWhenReleased() STANDARD_OUT
+    robot enabled, A not pressed   motor output = 0.00
+    A pressed                      motor output = 0.50
+    A held                         motor output = 0.50
+    A released                     motor output = 0.00
+
+MotorButtonTest > motorRunsWhileAHeldAndStopsWhenReleased() PASSED
+
+PositionTest > motorReachesSetpoint() STANDARD_OUT
+    t = 0.0s   position = 0.00 rot   output = 0.50
+    t = 0.2s   position = 0.95 rot   output = 0.50
+    t = 0.4s   position = 1.91 rot   output = 0.50
+    t = 0.6s   position = 2.88 rot   output = 0.50
+    t = 0.8s   position = 3.83 rot   output = 0.42
+    t = 1.0s   position = 4.44 rot   output = 0.21
+    t = 1.2s   position = 4.73 rot   output = 0.10
+    t = 1.4s   position = 4.87 rot   output = 0.05
+    t = 1.6s   position = 4.94 rot   output = 0.02
+    t = 1.8s   position = 4.95 rot   output = 0.00
+    t = 2.0s   position = 4.95 rot   output = 0.00
+
+PositionTest > motorReachesSetpoint() PASSED
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 1 executed, 3 up-to-date
